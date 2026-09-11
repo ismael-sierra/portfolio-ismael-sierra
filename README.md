@@ -1,43 +1,153 @@
 # 🌐 Portfolio de Ismael Sierra Vega
 
-Este es el portfolio personal de **Ismael Sierra Vega**, desarrollado como una aplicación web moderna con React. El objetivo es presentar mi perfil profesional, proyectos destacados, habilidades y datos de contacto de forma clara, responsiva y visualmente atractiva.
+Portfolio personal de **Ismael Sierra Vega**, desarrollador de aplicaciones web y multiplataforma.
+
+Este proyecto ha sido desarrollado con **React + Vite** con el objetivo de presentar mi perfil profesional, formación, habilidades técnicas, proyectos destacados y diferentes formas de contacto de manera clara, moderna, responsive y accesible.
+
+🌐 **Portfolio:** https://portfolio-ismael-sierra.vercel.app/
+
 
 ---
 
 ## 🚀 Tecnologías utilizadas
 
-- **React** (Vite)
-- **JavaScript moderno (ES6+)**
-- **CSS modular y responsive (Mobile First)**
-- **Modo oscuro integrado**
-- **EmailJS** para enviar correos desde el formulario de contacto
-- **Despliegue en Vercel**
+### Frontend
+
+- **React**
+- **Vite**
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
+- **Responsive Design**
+- **Mobile First**
+- **React Router**
+- **Lucide React**
+
+### Otras tecnologías
+
+- **Astro**
+- **EmailJS**
+- **Git**
+- **GitHub**
+- **Vercel**
 
 ---
 
-## 📸 Capturas de pantalla
+## ✨ Funcionalidades
 
-Puedes ver una demo en producción aquí:  
-🔗 [https://futstats.vercel.app](https://futstats.vercel.app)
+- 🌙 **Modo claro / oscuro**
+- 📱 **Diseño responsive** adaptado a diferentes tamaños de pantalla
+- 🍔 **Menú hamburguesa** para dispositivos móviles
+- 🖼️ **Carrusel de proyectos** con desplazamiento automático
+- ⏸️ Pausa del carrusel al pasar el ratón por encima
+- 📩 **Formulario de contacto** mediante EmailJS
+- 🔗 Enlaces directos a GitHub, LinkedIn, email y WhatsApp
+- 🧭 **Navegación entre secciones/páginas** mediante React Router
+- 💻 Presentación de proyectos y tecnologías utilizadas
+- ⚡ Desarrollo y despliegue mediante Vite y Vercel
 
-![Demo del Portfolio](./public/assets/Dashboard-p1.png)
+---
+
+## 📂 Proyectos destacados
+
+### 📱 FitManager
+
+Aplicación Android nativa desarrollada como **Proyecto Fin de Ciclo de Desarrollo de Aplicaciones Multiplataforma (DAM)**.
+
+Permite crear y gestionar rutinas de entrenamiento, iniciar sesiones, registrar el progreso físico, consultar estadísticas y establecer objetivos.
+
+**Tecnologías:**
+
+- Java
+- Android Studio
+- Firebase Authentication
+- Firebase Firestore
+- Material Design
+- Fragments
+- RecyclerView
+- SharedPreferences
+
+🔗 Código fuente:  
+https://github.com/ismael-sierra/fitmanager-app
+
+---
+
+### ⚽ FutStats
+
+Aplicación web **Full Stack** desarrollada como Trabajo Fin de Máster.
+
+Está orientada a futbolistas amateur y permite registrar, consultar y analizar estadísticas de partidos mediante un dashboard interactivo.
+
+Incluye gestión de partidos, métricas, estadísticas y gráficos, además de un diseño responsive basado en Mobile First.
+
+**Tecnologías:**
+
+- React
+- Node.js
+- MongoDB
+- CSS
+- Vercel
+- Render
+
+🌐 Proyecto:  
+https://futstats.vercel.app/
+
+---
+
+### 🍻 Terraza Miami
+
+Web profesional desarrollada para un negocio local.
+
+El proyecto está orientado a mejorar la presencia online del establecimiento, facilitando el acceso a información sobre el negocio, carta, contacto, ubicación y otros contenidos relevantes.
+
+La web incorpora diseño responsive, SEO, formulario de contacto, integración con WhatsApp y despliegue en Vercel.
+
+**Tecnologías:**
+
+- Astro
+- HTML5
+- CSS3
+- JavaScript
+- Web3Forms
+- SEO
+- Google Analytics
+- Google Search Console
+- Vercel
+
+🌐 Proyecto:  
+https://terraza-miami.vercel.app/
 
 ---
 
 ## 🧰 Estructura del proyecto
 
-```
-portfolio/
+```text
+portfolio-ismael-sierra/
+│
 ├── public/
-│   └── assets/                # Imágenes y recursos del portfolio
+│   └── assets/
+│       └── # Imágenes y recursos del portfolio
+│
 ├── src/
-│   ├── components/            # Navbar, Footer
-│   ├── pages/                 # Home, About, Projects, Contact
-│   ├── index.css              # Archivo .css principal
-│   └── App.jsx                # Estructura principal y router
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   └── ...
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   ├── Projects.jsx
+│   │   └── Contact.jsx
+│   │
+│   ├── App.jsx
+│   └── index.css
+│
 ├── index.html
-├── vite.config.js             # Configuración Vite
-└── package.json
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md 
 ```
 
 ---
@@ -84,26 +194,26 @@ Para desplegarlo tú mismo:
 
 ---
 
-## 🧠 Funcionalidades destacadas
-
-- ✅ Modo claro / oscuro con `useState` y `useEffect`.
-- ✅ Menú hamburguesa para móviles.
-- ✅ Carrusel de proyectos con scroll infinito automático.
-- ✅ Formulario de contacto funcional con EmailJS.
-- ✅ Diseño responsivo en todos los tamaños de pantalla.
+## 📚 Formación
+- 🎓 **CFGS Desarrollo de Aplicaciones Web (DAW)**
+- 🎓 **CFGS Desarrollo de Aplicaciones Multiplataforma (DAM)**
+- 🎓 **Máster en Desarrollo Full Stack & IA**
 
 ---
 
 ## 📩 Contacto
 
-- LinkedIn: [linkedin.com/in/ismael-sierra-vega](https://www.linkedin.com/in/ismael-sierra-vega/)
-- GitHub: [github.com/ismael-sierra](https://github.com/ismael-sierra)
-- Email: ismaelsierravega2003@gmail.com *(protegido en el formulario de contacto)*
+- 💼 LinkedIn: [linkedin.com/in/ismael-sierra-vega](https://www.linkedin.com/in/ismael-sierra-vega/)
+- 💻 GitHub: [github.com/ismael-sierra](https://github.com/ismael-sierra)
+- 📧 Email: ismaelsierravega2003@gmail.com
+- 📱 WhatsApp: +34 654 10 25 15
 
 ---
 
 ## 📝 Licencia
 
-Este proyecto es de uso personal y educativo. Siéntete libre de revisarlo, pero no lo distribuyas como propio.
+Este proyecto corresponde a mi portfolio personal y tiene fines profesionales y educativos.
+
+El código puede ser consultado como referencia, pero no debe ser redistribuido o presentado como propio.
 
 ---
