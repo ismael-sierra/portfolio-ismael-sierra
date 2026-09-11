@@ -16,7 +16,7 @@ function Home() {
         {" "}
         <div className="stat-card">
           {" "}
-          <h3>2</h3> <p>Proyectos principales</p>{" "}
+          <h3>3</h3> <p>Proyectos principales</p>{" "}
         </div>{" "}
         <div className="stat-card">
           {" "}

@@ -26,11 +26,14 @@
 
 .footer-icon-link {
   color: inherit;
-  transition: color 0.3s ease;
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
 }
 
 .footer-icon-link:hover {
   color: var(--color-link);
+  transform: scale(1.1);
 }
 
 .footer-icon {
