@@ -14,12 +14,76 @@ function Projects() {
     "Perfil.png",
   ];
 
+  const terrazaMiamiImages = [
+    "Inicio-TM.png",
+    "Carta-TM.png",
+    "Reseñas-TM.png",
+  ];
+
   return (
     <section className="projects-section">
+      {" "}
       <h2 className="projects-title">Proyectos</h2>
 
-      {/* FITMANAGER */}
+      {/* TERRAZA MIAMI */}
+      <div className="project-card">
+        <div className="slider-container">
+          <div className="slider-track">
+            {[...terrazaMiamiImages, ...terrazaMiamiImages].map(
+              (img, index) => (
+                <a
+                  key={index}
+                  href={`/assets/${img}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src={`/assets/${img}`}
+                    alt={`Captura Terraza Miami ${index + 1}`}
+                    className="project-image terraza-image"
+                  />
+                </a>
+              ),
+            )}
+          </div>
+        </div>
 
+        <div className="project-info">
+          <h3 className="project-name">Terraza Miami</h3>
+
+          <p className="project-description">
+            Terraza Miami es una página web profesional desarrollada para un
+            negocio local. El proyecto está orientado a mejorar su presencia
+            online, facilitar el acceso a la información del establecimiento y
+            ofrecer a los clientes una forma rápida y sencilla de contactar. La
+            web cuenta con un diseño responsive, optimización SEO, información
+            del negocio, carta, reseñas y diferentes vías de contacto.
+          </p>
+
+          <div className="project-tech">
+            <span className="badge">Astro</span>
+            <span className="badge">HTML</span>
+            <span className="badge">CSS</span>
+            <span className="badge">JavaScript</span>
+            <span className="badge">SEO</span>
+            <span className="badge">Web3Forms</span>
+            <span className="badge">Google Analytics</span>
+            <span className="badge">Google Search Console</span>
+            <span className="badge">Vercel</span>
+          </div>
+
+          <a
+            href="https://terraza-miami.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="project-link"
+          >
+            Ver proyecto
+          </a>
+        </div>
+      </div>
+
+      {/* FITMANAGER */}
       <div className="project-card">
         <div className="slider-container">
           <div className="slider-track">
@@ -75,9 +139,7 @@ function Projects() {
           </a>
         </div>
       </div>
-
       {/* FUTSTATS */}
-
       <div className="project-card">
         <div className="slider-container">
           <div className="slider-track">
