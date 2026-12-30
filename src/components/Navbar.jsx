@@ -1,17 +1,13 @@
 import { useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { Moon, Sun, Menu, X } from "lucide-react";
 import "./Navbar.css";
 
-function Navbar({ darkMode, setDarkMode }) {
-  const location = useLocation();
+function Navbar({ darkMode, toggleDarkMode }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const toggleDarkMode = () => setDarkMode((prev) => !prev);
   const toggleMenu = () => setMenuOpen((prev) => !prev);
   const closeMenu = () => setMenuOpen(false);
-
-  const isActive = (path) => (location.pathname === path ? "active" : "");
 
   return (
     <header className="navbar">
@@ -20,41 +16,37 @@ function Navbar({ darkMode, setDarkMode }) {
           Ismael Sierra Vega
         </Link>
 
-        <nav className={`nav-links ${menuOpen ? "open" : ""}`}>
-          <Link to="/" className={isActive("/")} onClick={closeMenu}>
+        <nav id="main-nav" className={`nav-links ${menuOpen ? "open" : ""}`}>
+          <NavLink to="/" end onClick={closeMenu}>
             Inicio
-          </Link>
-          <Link to="/about" className={isActive("/about")} onClick={closeMenu}>
+          </NavLink>
+          <NavLink to="/about" onClick={closeMenu}>
             Sobre mí
-          </Link>
-          <Link
-            to="/projects"
-            className={isActive("/projects")}
-            onClick={closeMenu}
-          >
+          </NavLink>
+          <NavLink to="/projects" onClick={closeMenu}>
             Proyectos
-          </Link>
-          <Link
-            to="/contact"
-            className={isActive("/contact")}
-            onClick={closeMenu}
-          >
+          </NavLink>
+          <NavLink to="/contact" onClick={closeMenu}>
             Contacto
-          </Link>
+          </NavLink>
         </nav>
 
         <div className="navbar-actions">
           <button
+            type="button"
             onClick={toggleDarkMode}
             className="theme-toggle"
-            aria-label="Modo oscuro"
+            aria-label={darkMode ? "Activar modo claro" : "Activar modo oscuro"}
           >
             {darkMode ? <Sun /> : <Moon />}
           </button>
           <button
+            type="button"
             onClick={toggleMenu}
             className="menu-toggle"
-            aria-label="Menú móvil"
+            aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
+            aria-expanded={menuOpen}
+            aria-controls="main-nav"
           >
             {menuOpen ? <X /> : <Menu />}
           </button>

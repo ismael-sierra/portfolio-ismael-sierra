@@ -42,18 +42,6 @@
   fill: currentColor;
 }
 
-/* Dark mode */
-@media (prefers-color-scheme: dark) {
-  .footer {
-    background-color: #111827;
-    color: #d1d5db;
-  }
-
-  .footer-icon-link:hover {
-    color: #60a5fa;
-  }
-}
-
 @media (min-width: 768px) {
   .footer-container {
     flex-direction: row;

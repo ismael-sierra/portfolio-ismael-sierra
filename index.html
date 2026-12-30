@@ -1,12 +1,44 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mi Portfolio</title>
+    <title>Ismael Sierra Vega | Desarrollador Full Stack</title>
+    <meta
+      name="description"
+      content="Portfolio de Ismael Sierra Vega, desarrollador Full Stack de aplicaciones web y multiplataforma. Conoce mis proyectos, tecnologías y formación."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:url" content="https://portfolio-ismael-sierra.vercel.app/" />
+    <meta property="og:title" content="Ismael Sierra Vega | Desarrollador Full Stack" />
+    <meta
+      property="og:description"
+      content="Portfolio con mis proyectos, tecnologías y formación en desarrollo web y multiplataforma."
+    />
+    <meta property="og:image" content="https://portfolio-ismael-sierra.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
+    <script>
+      // Aplica el tema antes de pintar la página para evitar un parpadeo
+      (function () {
+        var saved = null;
+        try {
+          saved = localStorage.getItem("theme");
+        } catch (e) {
+          // localStorage puede estar bloqueado
+        }
+        var dark = saved
+          ? saved === "dark"
+          : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.body.className = dark ? "dark-mode" : "light-mode";
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

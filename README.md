@@ -132,13 +132,19 @@ portfolio-ismael-sierra/
 │   ├── components/
 │   │   ├── Navbar.jsx
 │   │   ├── Footer.jsx
-│   │   └── ...
+│   │   ├── ProjectCard.jsx
+│   │   └── ScrollToTop.jsx
+│   │
+│   ├── data/
+│   │   ├── projects.js
+│   │   └── technologies.js
 │   │
 │   ├── pages/
 │   │   ├── Home.jsx
 │   │   ├── About.jsx
 │   │   ├── Projects.jsx
-│   │   └── Contact.jsx
+│   │   ├── Contact.jsx
+│   │   └── NotFound.jsx
 │   │
 │   ├── App.jsx
 │   └── index.css
@@ -158,7 +164,7 @@ portfolio-ismael-sierra/
 
 ```bash
 git clone https://github.com/ismael-sierra/portfolio-ismael-sierra
-cd tu-repo
+cd portfolio-ismael-sierra
 ```
 
 2. Instala las dependencias:

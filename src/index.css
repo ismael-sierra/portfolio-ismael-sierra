@@ -14,11 +14,13 @@ body {
 }
 
 body.light-mode {
+  color-scheme: light;
   background-color: #ffffff;
   color: #1f1f1f;
 }
 
 body.dark-mode {
+  color-scheme: dark;
   background-color: #1A2A44;
   color: #e4e4e4;
 }
@@ -68,10 +70,34 @@ button.toggle-dark-mode {
   --bg: #ffffff;
   --text: #1f1f1f;
   --accent: #2563eb;
+
+  --color-bg: #ffffff;
+  --color-bg-light: #f8fafc;
+  --color-text-main: #1f1f1f;
+  --color-text-secondary: #4b5563;
+  --color-border: #d1d5db;
+  --color-input-bg: #ffffff;
+  --color-primary: #2563eb;
+  --color-primary-dark: #1e40af;
+  --color-primary-light: #dbeafe;
+  --color-link: #2563eb;
+  --color-error: #b91c1c;
 }
 
 body.dark-mode {
   --bg: #1A2A44;
   --text: #e4e4e4;
-  --accent: #3b82f6;
+  --accent: #60a5fa;
+
+  --color-bg: #1a2a44;
+  --color-bg-light: #22355a;
+  --color-text-main: #e4e4e4;
+  --color-text-secondary: #cbd5e1;
+  --color-border: #475569;
+  --color-input-bg: #374151;
+  --color-primary: #2563eb;
+  --color-primary-dark: #1e40af;
+  --color-primary-light: #1e3a8a;
+  --color-link: #60a5fa;
+  --color-error: #fca5a5;
 }

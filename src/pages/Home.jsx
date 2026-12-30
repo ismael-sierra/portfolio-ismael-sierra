@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "./Home.css";
 
 function Home() {
@@ -13,23 +14,22 @@ function Home() {
         aplicaciones web y móviles.
       </p>
       <section className="stats-section">
-        {" "}
         <div className="stat-card">
-          {" "}
-          <h3>3</h3> <p>Proyectos principales</p>{" "}
-        </div>{" "}
+          <h3>3</h3>
+          <p>Proyectos principales</p>
+        </div>
         <div className="stat-card">
-          {" "}
-          <h3>10+</h3> <p>Tecnologías</p>{" "}
-        </div>{" "}
+          <h3>10+</h3>
+          <p>Tecnologías</p>
+        </div>
         <div className="stat-card">
-          {" "}
-          <h3>3</h3> <p>Titulaciones</p>{" "}
-        </div>{" "}
+          <h3>3</h3>
+          <p>Titulaciones</p>
+        </div>
       </section>
-      <a href="/projects" className="home-button">
+      <Link to="/projects" className="home-button">
         Ver proyectos
-      </a>
+      </Link>
     </section>
   );
 }
